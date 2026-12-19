@@ -87,6 +87,8 @@ Un navigateur range les données par adresse de site. Quand plusieurs applicatio
 ## Aide, sécurité et droits
 
 - Adresse électronique : [servicesettech@gmail.com](mailto:servicesettech@gmail.com)
+- WhatsApp : [+212 684 077 228](https://wa.me/212684077228)
+- Téléphone : [+212 684 077 228](tel:+212684077228)
 - [Guides dans le wiki](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/wiki)
 - [Poser une question](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/discussions)
 - [Contribuer ou signaler un problème](CONTRIBUTING.md)

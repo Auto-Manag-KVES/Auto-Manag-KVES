@@ -4,7 +4,7 @@
 
 Le gestionnaire de poche de l'auto-entrepreneur marocain : clients, devis et factures PDF, encaissements, dépenses, déclarations et simulateur d'impôt, **hors ligne**, **chiffré**, **gratuit** et **sans compte**.
 
-**Langues :** Français · [English](README.en.md) · [العربية](README.ar.md)
+**Accueil** · Français · [English](README.en.md) · [العربية](README.ar.md)
 
 [![Publication](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/actions/workflows/publier.yml/badge.svg)](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/actions/workflows/publier.yml)
 

@@ -61,6 +61,8 @@ L'application aide à gérer. Elle ne remplace ni un comptable ni l'administrati
 | Ensuite, 3 | [Déménagement des données et contrôle](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/issues/7) |
 | Ensuite, 4 | [Adresse propre pour Coach-Mass KVES](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/issues/8) |
 
+Toutes les versions, de la première à la dernière : [historique](HISTORIQUE.md) · [fichiers des versions publiées](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/releases)
+
 ## Pourquoi cette adresse ?
 
 Un navigateur range les données par adresse de site. Quand plusieurs applications partagent la même, vider les données de l'une efface aussi celles des autres. Ici, Auto Manag KVES a sa propre adresse, donc son propre espace.

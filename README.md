@@ -1,8 +1,10 @@
-<p align="center"><a href="https://auto-manag-kves.github.io/Auto-Manag-KVES/"><img src="https://auto-manag-kves.github.io/Auto-Manag-KVES/docs/banner.jpg" alt="Auto Manag KVES, application de gestion pour auto-entrepreneur au Maroc" width="100%"></a></p>
+<p align="center"><a href="https://auto-manag-kves.github.io/Auto-Manag-KVES/"><img src="docs/banniere-fr.jpg" alt="Auto Manag KVES, application de gestion pour auto-entrepreneur au Maroc" width="100%"></a></p>
 
 # Auto Manag KVES
 
 Le gestionnaire de poche de l'auto-entrepreneur marocain : clients, devis et factures PDF, encaissements, dépenses, déclarations et simulateur d'impôt, **hors ligne**, **chiffré**, **gratuit** et **sans compte**.
+
+**Langues :** Français · [English](README.en.md) · [العربية](README.ar.md)
 
 [![Publication](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/actions/workflows/publier.yml/badge.svg)](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/actions/workflows/publier.yml)
 
@@ -18,6 +20,7 @@ Le gestionnaire de poche de l'auto-entrepreneur marocain : clients, devis et fac
 
 - [En bref](#en-bref)
 - [Installer](#installer)
+- [Chronologie](#chronologie)
 - [Pourquoi cette adresse ?](#pourquoi-cette-adresse-)
 - [Comment la copie est publiée](#comment-la-copie-est-publiée)
 - [Questions fréquentes](#questions-fréquentes)
@@ -42,6 +45,21 @@ L'application aide à gérer. Elle ne remplace ni un comptable ni l'administrati
 1. Ouvre https://auto-manag-kves.github.io/Auto-Manag-KVES/ dans Chrome (Android, ordinateur) ou Safari (iPhone, iPad).
 2. Choisis **Installer l'application** ou **Sur l'écran d'accueil**.
 3. Ouvre l'icône une première fois avec internet. Ensuite, tout fonctionne hors ligne.
+
+## Chronologie
+
+| Date | Étape |
+|---|---|
+| 24 novembre 2026 | Premiers fichiers dans le dépôt d'origine |
+| 28 novembre 2026 | Première version publiée, la 2.1.2 |
+| 14 décembre 2026 | Version 2.1.94 : darija relue par un locuteur natif |
+| 17 décembre 2026 | Version 2.1.97 : nouvel accueil |
+| 18 décembre 2026 | Version 2.1.101 : rappel des échéances par notification |
+| **19 décembre 2026** | **Ouverture de cette adresse séparée, en essai** |
+| Ensuite, 1 | [Essai sur un vrai téléphone](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/issues/5) |
+| Ensuite, 2 | [Version 2.1.102 avec le déménagement guidé](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/issues/6) |
+| Ensuite, 3 | [Déménagement des données et contrôle](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/issues/7) |
+| Ensuite, 4 | [Adresse propre pour Coach-Mass KVES](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/issues/8) |
 
 ## Pourquoi cette adresse ?
 
@@ -68,6 +86,9 @@ Un navigateur range les données par adresse de site. Quand plusieurs applicatio
 
 ## Aide, sécurité et droits
 
+- Adresse électronique : [servicesettech@gmail.com](mailto:servicesettech@gmail.com)
+- WhatsApp : [+212 684 077 228](https://wa.me/212684077228)
+- Téléphone : [+212 684 077 228](tel:+212684077228)
 - [Guides dans le wiki](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/wiki)
 - [Poser une question](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/discussions)
 - [Contribuer ou signaler un problème](CONTRIBUTING.md)

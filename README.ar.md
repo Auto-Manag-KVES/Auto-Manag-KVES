@@ -1,4 +1,4 @@
-<p align="center"><a href="https://auto-manag-kves.github.io/Auto-Manag-KVES/"><img src="https://auto-manag-kves.github.io/Auto-Manag-KVES/docs/banner.jpg" alt="Auto Manag KVES، تطبيق تدبير للمقاول الذاتي بالمغرب" width="100%"></a></p>
+<p align="center"><a href="https://auto-manag-kves.github.io/Auto-Manag-KVES/"><img src="docs/banniere-ar.jpg" alt="Auto Manag KVES، تطبيق تدبير للمقاول الذاتي بالمغرب" width="100%"></a></p>
 
 <div dir="rtl" lang="ar">
 

@@ -44,7 +44,7 @@ jobs:
           rm -rf site/.github site/tests site/outils
           touch site/.nojekyll
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
       - id: pages

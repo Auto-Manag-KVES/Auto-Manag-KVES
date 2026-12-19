@@ -87,6 +87,8 @@ A browser stores data by site address. When several apps share the same one, cle
 ## Help, security and rights
 
 - Email: [servicesettech@gmail.com](mailto:servicesettech@gmail.com)
+- WhatsApp: [+212 684 077 228](https://wa.me/212684077228)
+- Phone: [+212 684 077 228](tel:+212684077228)
 - [Guide in the wiki](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/wiki/English)
 - [Ask a question](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/discussions)
 - [Contribute or report a problem](CONTRIBUTING.md)

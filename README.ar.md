@@ -6,7 +6,7 @@
 
 مُدير الجيب للمقاول الذاتي المغربي: الزبناء، عروض الأثمان والفواتير بصيغة PDF، المقبوضات، المصاريف، الإقرارات الضريبية ومحاكي الضريبة، **بدون إنترنت**، **مشفّر**، **مجاني** و**بدون حساب**.
 
-**اللغات:** [Français](README.md) · [English](README.en.md) · العربية
+**الرئيسية** · [Français](README.md) · [English](README.en.md) · العربية
 
 [![Publication](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/actions/workflows/publier.yml/badge.svg)](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/actions/workflows/publier.yml)
 

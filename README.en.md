@@ -4,7 +4,7 @@
 
 The pocket manager for Moroccan auto-entrepreneurs: clients, PDF quotes and invoices, receipts, expenses, tax declarations and a tax simulator, **offline**, **encrypted**, **free** and **with no account**.
 
-**Languages:** [Français](README.md) · English · [العربية](README.ar.md)
+**Home** · [Français](README.md) · English · [العربية](README.ar.md)
 
 [![Publication](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/actions/workflows/publier.yml/badge.svg)](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/actions/workflows/publier.yml)
 

@@ -1,0 +1,42 @@
+# Copie de DarkAngelDaoud/Auto-Manag-KVES, publiée sous une adresse séparée.
+# Le code reste dans le dépôt d'origine. Rien n'est publié si la signature du propriétaire n'est pas valide.
+name: Publier la copie signée
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */6 * * *'
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - name: Copier le dépôt d'origine
+        run: git clone --depth 1 --branch main https://github.com/DarkAngelDaoud/Auto-Manag-KVES.git source
+      - name: Vérifier la signature du propriétaire
+        working-directory: source
+        run: node outils/verifier.js
+      - name: Préparer le site
+        run: |
+          mkdir site
+          cd source
+          git archive HEAD | tar -x -C ../site
+          rm -rf ../site/.github ../site/tests ../site/outils
+          touch ../site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: pages
+        uses: actions/deploy-pages@v4

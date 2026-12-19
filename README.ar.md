@@ -93,8 +93,8 @@
 ## المساعدة والأمان والحقوق
 
 - البريد الإلكتروني: [servicesettech@gmail.com](mailto:servicesettech@gmail.com)
-- واتساب: <a href="https://wa.me/212684077228"><bdi dir="ltr">+212 684 077 228</bdi></a>
-- الهاتف: <a href="tel:+212684077228"><bdi dir="ltr">+212 684 077 228</bdi></a>
+- واتساب: [⁦+212 684 077 228⁩](https://wa.me/212684077228)
+- الهاتف: ⁦+212 684 077 228⁩
 - [الدليل](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/wiki/Arabic)
 - [اطرح سؤالا](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/discussions)
 - [المساهمة أو الإبلاغ عن مشكلة](CONTRIBUTING.md)

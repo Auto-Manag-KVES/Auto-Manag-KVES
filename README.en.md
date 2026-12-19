@@ -1,4 +1,4 @@
-<p align="center"><a href="https://auto-manag-kves.github.io/Auto-Manag-KVES/"><img src="https://auto-manag-kves.github.io/Auto-Manag-KVES/docs/banner.jpg" alt="Auto Manag KVES, management app for auto-entrepreneurs in Morocco" width="100%"></a></p>
+<p align="center"><a href="https://auto-manag-kves.github.io/Auto-Manag-KVES/"><img src="docs/banniere-en.jpg" alt="Auto Manag KVES, management app for auto-entrepreneurs in Morocco" width="100%"></a></p>
 
 # Auto Manag KVES
 

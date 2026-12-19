@@ -67,6 +67,8 @@
 | لاحقا، 3 | [نقل البيانات والتحقق منها](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/issues/7) |
 | لاحقا، 4 | [عنوان مستقل لتطبيق Coach-Mass KVES](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/issues/8) |
 
+كل الإصدارات من الأول إلى الأخير: [السجل بالفرنسية](HISTORIQUE.md) · [ملفات الإصدارات المنشورة](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/releases)
+
 ## لماذا هذا العنوان؟
 
 يحفظ المتصفح البيانات حسب عنوان الموقع. عندما تتقاسم عدة تطبيقات العنوان نفسه، فإن مسح بيانات أحدها يمسح بيانات الأخرى أيضا. هنا، لتطبيق Auto Manag KVES عنوانه الخاص، وبالتالي مساحته الخاصة.

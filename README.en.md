@@ -61,6 +61,8 @@ The app helps you manage. It does not replace an accountant or the administratio
 | Next, 3 | [Move the data and check it](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/issues/7) |
 | Next, 4 | [Coach-Mass KVES gets its own address](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/issues/8) |
 
+Every version, from first to last: [history, in French](HISTORIQUE.md) · [published version files](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/releases)
+
 ## Why this address?
 
 A browser stores data by site address. When several apps share the same one, clearing the data of one also wipes the others. Here, Auto Manag KVES has its own address, so it has its own space.

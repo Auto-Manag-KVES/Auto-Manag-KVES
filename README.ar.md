@@ -12,8 +12,8 @@
 
 **[افتح التطبيق](https://auto-manag-kves.github.io/Auto-Manag-KVES/)** · [اكتشفه بالصور والفيديو](https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/) · [الشيفرة المصدرية](https://github.com/DarkAngelDaoud/Auto-Manag-KVES) · [الدليل](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/wiki/Arabic)
 
-> [!IMPORTANT]
-> هذا العنوان **قيد التجربة** منذ 19 دجنبر 2026. إذا كنت تستعمل التطبيق من قبل، فواصل إدخال بياناتك في العنوان القديم إلى أن يقترح عليك التطبيق الانتقال.
+> [!NOTE]
+> هل تستعمل التطبيق منذ مدة؟ هذا العنوان يعوّض العنوان القديم <code dir="ltr">darkangeldaoud.github.io/Auto-Manag-KVES/</code>. بياناتك لا تنتقل وحدها: في العنوان القديم افتح شاشة النسخ الاحتياطي، ثم اتبع **الانتقال الموجَّه**. لا تمسح أي شيء قبل مقارنة الأرقام في الجهتين.
 
 </div>
 
@@ -30,6 +30,7 @@
 - [لماذا هذا العنوان؟](#لماذا-هذا-العنوان)
 - [كيف تُنشر النسخة](#كيف-تُنشر-النسخة)
 - [أسئلة شائعة](#أسئلة-شائعة)
+- [تطبيقات KVES](#تطبيقات-kves)
 - [المساعدة والأمان والحقوق](#المساعدة-والأمان-والحقوق)
 
 ## باختصار
@@ -48,7 +49,7 @@
 
 ## التثبيت
 
-1. افتح https://auto-manag-kves.github.io/Auto-Manag-KVES/ في Chrome (أندرويد، الحاسوب) أو Safari (آيفون، آيباد).
+1. [افتح التطبيق](https://auto-manag-kves.github.io/Auto-Manag-KVES/) في Chrome (أندرويد، الحاسوب) أو Safari (آيفون، آيباد).
 2. اختر **تثبيت التطبيق** أو **إضافة إلى الشاشة الرئيسية**.
 3. افتح الأيقونة مرة واحدة مع الإنترنت. بعد ذلك يعمل كل شيء دون اتصال.
 
@@ -61,11 +62,10 @@
 | 14 دجنبر 2026 | الإصدار 2.1.94: مراجعة الدارجة من طرف متحدث بها |
 | 17 دجنبر 2026 | الإصدار 2.1.97: صفحة رئيسية جديدة |
 | 18 دجنبر 2026 | الإصدار 2.1.101: تذكير بالآجال عبر الإشعارات |
-| **19 دجنبر 2026** | **فتح هذا العنوان المستقل، قيد التجربة** |
-| لاحقا، 1 | [التجربة على هاتف حقيقي](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/issues/5) |
-| لاحقا، 2 | [الإصدار 2.1.102 مع انتقال موجَّه](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/issues/6) |
-| لاحقا، 3 | [نقل البيانات والتحقق منها](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/issues/7) |
-| لاحقا، 4 | [عنوان مستقل لتطبيق Coach-Mass KVES](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/issues/8) |
+| 19 دجنبر 2026 | **فتح هذا العنوان المستقل** |
+| 19 دجنبر 2026 | نجاح التجربة على الهاتف |
+| 19 دجنبر 2026 | الإصدار 2.1.104: انتقال موجَّه، مظهر فاتح افتراضيا، شعار جديد |
+| 19 دجنبر 2026 | عنوان مستقل لتطبيق Coach-Mass KVES أيضا |
 
 كل الإصدارات من الأول إلى الأخير: [السجل بالفرنسية](HISTORIQUE.md) · [ملفات الإصدارات المنشورة](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/releases)
 
@@ -91,6 +91,30 @@
 **ماذا يحدث إذا مسحت بيانات المتصفح؟** تُحذف بيانات التطبيق. ولاسترجاعها تحتاج إلى نسخة احتياطية مع كلمة مرورها أو مفتاح الاسترداد.
 
 **أين الشيفرة المصدرية؟** في [المستودع الأصلي](https://github.com/DarkAngelDaoud/Auto-Manag-KVES). هذا المستودع مخصص للنشر فقط.
+
+## تطبيقات KVES
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/"><img src="https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/img/apercu.jpg" alt="معاينة Auto Manag KVES" width="100%"></a>
+      <p><b>Auto Manag KVES</b><br>فواتير PDF والسقف السنوي والإقرارات للمقاول الذاتي المغربي.</p>
+      <p><a href="https://auto-manag-kves.github.io/Auto-Manag-KVES/"><b>◀ افتح</b></a> · <a href="https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/">صفحة التعريف</a> · <a href="https://github.com/DarkAngelDaoud/Auto-Manag-KVES">الشيفرة</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/"><img src="https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/img/apercu.jpg" alt="معاينة Coach-Mass KVES" width="100%"></a>
+      <p><b>Coach-Mass KVES</b><br>حصص موجَّهة بالصوت ووجبات ومتابعة، في المنزل وبدون معدات.</p>
+      <p><a href="https://coach-mass-kves.github.io/Coach-Mass-KVES/"><b>◀ افتح</b></a> · <a href="https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/">صفحة التعريف</a> · <a href="https://github.com/DarkAngelDaoud/Coach-Mass-KVES">الشيفرة</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://darkangeldaoud.github.io/badgequest-offline/"><img src="https://darkangeldaoud.github.io/badgequest-offline/docs/apercu.jpg" alt="معاينة BadgeQuest Offline" width="100%"></a>
+      <p><b>BadgeQuest Offline</b><br>مهام ومؤقّت ومتابعة لكسب شارات GitHub بنزاهة.</p>
+      <p><a href="https://darkangeldaoud.github.io/badgequest-offline/"><b>◀ افتح</b></a> · <a href="https://github.com/DarkAngelDaoud/badgequest-offline">الشيفرة</a></p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">كل المشاريع: <a href="https://github.com/DarkAngelDaoud">صفحة KVES Services &amp; Tech</a></p>
 
 ## المساعدة والأمان والحقوق
 

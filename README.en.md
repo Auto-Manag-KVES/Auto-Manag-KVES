@@ -10,8 +10,8 @@ The pocket manager for Moroccan auto-entrepreneurs: clients, PDF quotes and invo
 
 **[Open the app](https://auto-manag-kves.github.io/Auto-Manag-KVES/)** · [See it in pictures and video](https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/) · [Source code](https://github.com/DarkAngelDaoud/Auto-Manag-KVES) · [Wiki](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/wiki/English)
 
-> [!IMPORTANT]
-> This address has been **on trial** since 19 December 2026. If you already use the app, keep entering your data at the old address until the app offers you the move.
+> [!NOTE]
+> Have you used the app for a while? This address replaces the old one, `darkangeldaoud.github.io/Auto-Manag-KVES/`. Your data does not follow by itself: at the old address, open **More > Backup**, then follow the **guided move**. Do not erase anything until you have compared the figures on both sides.
 
 <p align="center"><img src="https://auto-manag-kves.github.io/Auto-Manag-KVES/docs/captures.jpg" alt="Auto Manag KVES screens: home, invoices, deadlines and tax simulator" width="100%"></p>
 <p align="center"><i>Screenshots taken with sample data, in French.</i></p>
@@ -24,6 +24,7 @@ The pocket manager for Moroccan auto-entrepreneurs: clients, PDF quotes and invo
 - [Why this address?](#why-this-address)
 - [How the copy is published](#how-the-copy-is-published)
 - [Frequently asked questions](#frequently-asked-questions)
+- [KVES apps](#kves-apps)
 - [Help, security and rights](#help-security-and-rights)
 
 ## In short
@@ -42,7 +43,7 @@ The app helps you manage. It does not replace an accountant or the administratio
 
 ## Install
 
-1. Open https://auto-manag-kves.github.io/Auto-Manag-KVES/ in Chrome (Android, computer) or Safari (iPhone, iPad).
+1. [Open the app](https://auto-manag-kves.github.io/Auto-Manag-KVES/) in Chrome (Android, computer) or Safari (iPhone, iPad).
 2. Choose **Install app** or **Add to Home Screen**.
 3. Open the icon once with internet. After that, everything works offline.
 
@@ -55,11 +56,10 @@ The app helps you manage. It does not replace an accountant or the administratio
 | 14 December 2026 | Version 2.1.94: Darija reviewed by a native speaker |
 | 17 December 2026 | Version 2.1.97: new home screen |
 | 18 December 2026 | Version 2.1.101: deadline reminders by notification |
-| **19 December 2026** | **This separate address opens, on trial** |
-| Next, 1 | [Test on a real phone](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/issues/5) |
-| Next, 2 | [Version 2.1.102 with the guided move](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/issues/6) |
-| Next, 3 | [Move the data and check it](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/issues/7) |
-| Next, 4 | [Coach-Mass KVES gets its own address](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/issues/8) |
+| 19 December 2026 | **This separate address opens** |
+| 19 December 2026 | Phone test passed |
+| 19 December 2026 | Version 2.1.104: guided move, light theme by default, new logo |
+| 19 December 2026 | Coach-Mass KVES gets its own address too |
 
 Every version, from first to last: [history, in French](HISTORIQUE.md) · [published version files](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/releases)
 
@@ -85,6 +85,30 @@ A browser stores data by site address. When several apps share the same one, cle
 **What happens if I clear the browser data?** The app's data is erased. You need a backup, and its password or the recovery key, to get it back.
 
 **Where is the code?** In the [original repository](https://github.com/DarkAngelDaoud/Auto-Manag-KVES). This one only handles publication.
+
+## KVES apps
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/"><img src="https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/img/apercu.jpg" alt="Preview of Auto Manag KVES" width="100%"></a>
+      <p><b>Auto Manag KVES</b><br>PDF invoices, ceiling and declarations for Moroccan auto-entrepreneurs.</p>
+      <p><a href="https://auto-manag-kves.github.io/Auto-Manag-KVES/"><b>▶ Open</b></a> · <a href="https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/">Website</a> · <a href="https://github.com/DarkAngelDaoud/Auto-Manag-KVES">Code</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/"><img src="https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/img/apercu.jpg" alt="Preview of Coach-Mass KVES" width="100%"></a>
+      <p><b>Coach-Mass KVES</b><br>Voice-guided workouts, meals and tracking, at home with no equipment.</p>
+      <p><a href="https://coach-mass-kves.github.io/Coach-Mass-KVES/"><b>▶ Open</b></a> · <a href="https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/">Website</a> · <a href="https://github.com/DarkAngelDaoud/Coach-Mass-KVES">Code</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://darkangeldaoud.github.io/badgequest-offline/"><img src="https://darkangeldaoud.github.io/badgequest-offline/docs/apercu.jpg" alt="Preview of BadgeQuest Offline" width="100%"></a>
+      <p><b>BadgeQuest Offline</b><br>Quests, timer and tracking to earn GitHub badges honestly.</p>
+      <p><a href="https://darkangeldaoud.github.io/badgequest-offline/"><b>▶ Open</b></a> · <a href="https://github.com/DarkAngelDaoud/badgequest-offline">Code</a></p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">All projects: <a href="https://github.com/DarkAngelDaoud">KVES Services &amp; Tech profile</a></p>
 
 ## Help, security and rights
 

@@ -246,3 +246,11 @@ La date est celle de l'arrivée de la version dans le [dépôt d'origine](https:
 | 2.1.99 | Thème de fête étendu aux onglets Clients, Factures, Échéances et Plus : le titre de l'écran prend le décor du moment |
 | 2.1.100 | Stockage plein ou bloqué : une fenêtre prévient que la saisie n'est pas encore enregistrée et propose une sauvegarde |
 | 2.1.101 | Rappel des échéances par notification, désactivé par défaut |
+
+## 19 décembre 2026
+
+| Version | Changement |
+|---|---|
+| 2.1.102 | Déménagement guidé vers une adresse réservée à Auto Manag : sauvegarde, restauration, comparaison, confirmation |
+| 2.1.103 | Thème clair par défaut, navigation sur le côté sur ordinateur, fichiers terminés par -O (ordinateur) ou -M (mobile) |
+| 2.1.104 | Logo propre à Auto Manag, menu Plus en rubriques courtes, navigation à droite sur ordinateur et en bas sur mobile |

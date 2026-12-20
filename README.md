@@ -10,8 +10,8 @@ Le gestionnaire de poche de l'auto-entrepreneur marocain : clients, devis et fac
 
 **[Ouvrir l'application](https://auto-manag-kves.github.io/Auto-Manag-KVES/)** · [Découvrir en images et en vidéo](https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/) · [Code source](https://github.com/DarkAngelDaoud/Auto-Manag-KVES) · [Wiki](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/wiki)
 
-> [!IMPORTANT]
-> Cette adresse est **en essai** depuis le 19 décembre 2026. Si tu utilises déjà l'application, continue à saisir tes données à l'ancienne adresse jusqu'à ce que l'application te propose le déménagement.
+> [!NOTE]
+> Tu utilises l'application depuis longtemps ? Cette adresse remplace l'ancienne, `darkangeldaoud.github.io/Auto-Manag-KVES/`. Tes données ne suivent pas toutes seules : à l'ancienne adresse, ouvre **Plus > Sauvegarde**, puis suis le **déménagement guidé**. N'efface rien avant d'avoir comparé les chiffres des deux côtés.
 
 <p align="center"><img src="https://auto-manag-kves.github.io/Auto-Manag-KVES/docs/captures.jpg" alt="Écrans d'Auto Manag KVES : accueil, factures, échéances et simulateur d'impôt" width="100%"></p>
 <p align="center"><i>Captures réalisées avec des données de démonstration.</i></p>
@@ -24,6 +24,7 @@ Le gestionnaire de poche de l'auto-entrepreneur marocain : clients, devis et fac
 - [Pourquoi cette adresse ?](#pourquoi-cette-adresse-)
 - [Comment la copie est publiée](#comment-la-copie-est-publiée)
 - [Questions fréquentes](#questions-fréquentes)
+- [Les applications KVES](#les-applications-kves)
 - [Aide, sécurité et droits](#aide-sécurité-et-droits)
 
 ## En bref
@@ -42,7 +43,7 @@ L'application aide à gérer. Elle ne remplace ni un comptable ni l'administrati
 
 ## Installer
 
-1. Ouvre https://auto-manag-kves.github.io/Auto-Manag-KVES/ dans Chrome (Android, ordinateur) ou Safari (iPhone, iPad).
+1. [Ouvre l'application](https://auto-manag-kves.github.io/Auto-Manag-KVES/) dans Chrome (Android, ordinateur) ou Safari (iPhone, iPad).
 2. Choisis **Installer l'application** ou **Sur l'écran d'accueil**.
 3. Ouvre l'icône une première fois avec internet. Ensuite, tout fonctionne hors ligne.
 
@@ -55,11 +56,10 @@ L'application aide à gérer. Elle ne remplace ni un comptable ni l'administrati
 | 14 décembre 2026 | Version 2.1.94 : darija relue par un locuteur natif |
 | 17 décembre 2026 | Version 2.1.97 : nouvel accueil |
 | 18 décembre 2026 | Version 2.1.101 : rappel des échéances par notification |
-| **19 décembre 2026** | **Ouverture de cette adresse séparée, en essai** |
-| Ensuite, 1 | [Essai sur un vrai téléphone](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/issues/5) |
-| Ensuite, 2 | [Version 2.1.102 avec le déménagement guidé](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/issues/6) |
-| Ensuite, 3 | [Déménagement des données et contrôle](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/issues/7) |
-| Ensuite, 4 | [Adresse propre pour Coach-Mass KVES](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/issues/8) |
+| 19 décembre 2026 | **Ouverture de cette adresse séparée** |
+| 19 décembre 2026 | Essai sur téléphone réussi |
+| 19 décembre 2026 | Version 2.1.104 : déménagement guidé, thème clair par défaut, nouveau logo |
+| 19 décembre 2026 | Coach-Mass KVES a aussi sa propre adresse |
 
 Toutes les versions, de la première à la dernière : [historique](HISTORIQUE.md) · [fichiers des versions publiées](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/releases)
 
@@ -85,6 +85,30 @@ Un navigateur range les données par adresse de site. Quand plusieurs applicatio
 **Que se passe-t-il si je vide les données du navigateur ?** Les données de l'application sont effacées. Il faut une sauvegarde et son mot de passe, ou la clé de récupération, pour les retrouver.
 
 **Où est le code ?** Dans le [dépôt d'origine](https://github.com/DarkAngelDaoud/Auto-Manag-KVES). Ce dépôt ne contient que la publication.
+
+## Les applications KVES
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/"><img src="https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/img/apercu.jpg" alt="Aperçu de Auto Manag KVES" width="100%"></a>
+      <p><b>Auto Manag KVES</b><br>Factures PDF, plafond et déclarations de l'auto-entrepreneur marocain.</p>
+      <p><a href="https://auto-manag-kves.github.io/Auto-Manag-KVES/"><b>▶ Ouvrir</b></a> · <a href="https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/">Vitrine</a> · <a href="https://github.com/DarkAngelDaoud/Auto-Manag-KVES">Code</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/"><img src="https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/img/apercu.jpg" alt="Aperçu de Coach-Mass KVES" width="100%"></a>
+      <p><b>Coach-Mass KVES</b><br>Séances guidées à la voix, repas et suivi, à la maison et sans matériel.</p>
+      <p><a href="https://coach-mass-kves.github.io/Coach-Mass-KVES/"><b>▶ Ouvrir</b></a> · <a href="https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/">Vitrine</a> · <a href="https://github.com/DarkAngelDaoud/Coach-Mass-KVES">Code</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://darkangeldaoud.github.io/badgequest-offline/"><img src="https://darkangeldaoud.github.io/badgequest-offline/docs/apercu.jpg" alt="Aperçu de BadgeQuest Offline" width="100%"></a>
+      <p><b>BadgeQuest Offline</b><br>Quêtes, chrono et suivi pour gagner les badges GitHub honnêtement.</p>
+      <p><a href="https://darkangeldaoud.github.io/badgequest-offline/"><b>▶ Ouvrir</b></a> · <a href="https://github.com/DarkAngelDaoud/badgequest-offline">Code</a></p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">Toutes les présentations : <a href="https://github.com/DarkAngelDaoud">profil KVES Services &amp; Tech</a></p>
 
 ## Aide, sécurité et droits
 

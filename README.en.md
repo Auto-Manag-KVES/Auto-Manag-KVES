@@ -37,7 +37,7 @@ The pocket manager for Moroccan auto-entrepreneurs: clients, PDF quotes and invo
 | Estimate tax and contribution | Quarterly estimate and simulator |
 | Keep data private | AES-256 encryption, no account, nothing sent |
 
-Four languages: French, English, العربية and Darija.
+Three languages: French, English and Modern Standard Arabic.
 
 The app helps you manage. It does not replace an accountant or the administration: amounts are indicative.
 
@@ -53,7 +53,7 @@ The app helps you manage. It does not replace an accountant or the administratio
 |---|---|
 | 24 November 2026 | First files in the original repository |
 | 28 November 2026 | First published release, 2.1.2 |
-| 14 December 2026 | Version 2.1.94: Darija reviewed by a native speaker |
+| 14 December 2026 | Version 2.1.94: language-content update |
 | 17 December 2026 | Version 2.1.97: new home screen |
 | 18 December 2026 | Version 2.1.101: deadline reminders by notification |
 | 19 December 2026 | **This separate address opens** |

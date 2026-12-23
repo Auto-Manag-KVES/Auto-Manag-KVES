@@ -37,7 +37,7 @@ Le gestionnaire de poche de l'auto-entrepreneur marocain : clients, devis et fac
 | Estimer l'impôt et la cotisation | Estimation par trimestre et simulateur |
 | Garder ses données chez soi | Chiffrement AES-256, aucun compte, aucun envoi |
 
-Quatre langues : français, English, العربية et darija.
+Trois langues : français, anglais et arabe standard.
 
 L'application aide à gérer. Elle ne remplace ni un comptable ni l'administration : les montants sont indicatifs.
 
@@ -53,7 +53,7 @@ L'application aide à gérer. Elle ne remplace ni un comptable ni l'administrati
 |---|---|
 | 24 novembre 2026 | Premiers fichiers dans le dépôt d'origine |
 | 28 novembre 2026 | Première version publiée, la 2.1.2 |
-| 14 décembre 2026 | Version 2.1.94 : darija relue par un locuteur natif |
+| 14 décembre 2026 | Version 2.1.94 : mise à jour linguistique |
 | 17 décembre 2026 | Version 2.1.97 : nouvel accueil |
 | 18 décembre 2026 | Version 2.1.101 : rappel des échéances par notification |
 | 19 décembre 2026 | **Ouverture de cette adresse séparée** |

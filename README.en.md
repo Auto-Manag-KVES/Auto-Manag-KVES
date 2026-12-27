@@ -2,7 +2,7 @@
 
 # Auto Manag KVES
 
-The pocket manager for Moroccan auto-entrepreneurs: clients, PDF quotes and invoices, receipts, expenses, tax declarations and a tax simulator, **offline**, **encrypted**, **free** and **with no account**.
+The pocket manager for Moroccan auto-entrepreneurs: clients, PDF quotes and invoices, receipts, expenses, tax declarations and a tax simulator, **offline**, **encrypted**, **free during the launch** and **with no account**.
 
 **Home** · [Français](README.md) · English · [العربية](README.ar.md)
 
@@ -11,7 +11,7 @@ The pocket manager for Moroccan auto-entrepreneurs: clients, PDF quotes and invo
 **[Open the app](https://auto-manag-kves.github.io/Auto-Manag-KVES/)** · [See it in pictures and video](https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/) · [Source code](https://github.com/DarkAngelDaoud/Auto-Manag-KVES) · [Wiki](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/wiki/English)
 
 > [!NOTE]
-> Have you used the app for a while? This address replaces the old one, `darkangeldaoud.github.io/Auto-Manag-KVES/`. Your data does not follow by itself: at the old address, open **More > Backup**, then follow the **guided move**. Do not erase anything until you have compared the figures on both sides.
+> Have you used the app for a while? This address replaces the old one, `darkangeldaoud.github.io/Auto-Manag-KVES/`. Your data does not move over automatically: at the old address, open **More > Backup**, then follow the **guided move**. Do not erase anything until you have compared the figures on both sides.
 
 <p align="center"><img src="https://auto-manag-kves.github.io/Auto-Manag-KVES/docs/captures.jpg" alt="Auto Manag KVES screens: home, invoices, deadlines and tax simulator" width="100%"></p>
 <p align="center"><i>Screenshots taken with sample data, in French.</i></p>
@@ -32,7 +32,7 @@ The pocket manager for Moroccan auto-entrepreneurs: clients, PDF quotes and invo
 | What an auto-entrepreneur needs | What the app does |
 |---|---|
 | Make quotes and invoices | Numbered PDFs, total in words, logo, reminders for unpaid invoices |
-| Follow the annual ceiling | Gauge on the home screen and an alert at 80 % |
+| Follow the annual ceiling | Gauge on the home screen and an alert at 80% |
 | Never miss a declaration | Quarterly deadlines, reminders and tracking |
 | Estimate tax and contribution | Quarterly estimate and simulator |
 | Keep data private | AES-256 encryption, no account, nothing sent |
@@ -44,7 +44,7 @@ The app helps you manage. It does not replace an accountant or the administratio
 ## Install
 
 1. [Open the app](https://auto-manag-kves.github.io/Auto-Manag-KVES/) in Chrome (Android, computer) or Safari (iPhone, iPad).
-2. Choose **Install app** or **Add to Home Screen**.
+2. Choose **Install and create shortcut** → **Install** (or **Install app** / **Add to Home Screen**, depending on your Chrome or Safari version).
 3. Open the icon once with internet. After that, everything works offline.
 
 ## Timeline
@@ -78,11 +78,11 @@ A browser stores data by site address. When several apps share the same one, cle
 
 ## Frequently asked questions
 
-**Is the app free?** Yes, with no ads and no account.
+**Is the app free?** Yes, during the launch. No ads and no account.
 
 **Is my data sent over the internet?** No. It stays encrypted on your device. Make regular backups.
 
-**What happens if I clear the browser data?** The app's data is erased. You need a backup, and its password or the recovery key, to get it back.
+**What happens if I clear the browser data?** The app's data is erased. You need a backup and its password, or the recovery key, to restore it.
 
 **Where is the code?** In the [original repository](https://github.com/DarkAngelDaoud/Auto-Manag-KVES). This one only handles publication.
 
@@ -113,8 +113,6 @@ A browser stores data by site address. When several apps share the same one, cle
 ## Help, security and rights
 
 - Email: [servicesettech@gmail.com](mailto:servicesettech@gmail.com)
-- WhatsApp: [+212 684 077 228](https://wa.me/212684077228)
-- Phone: [+212 684 077 228](tel:+212684077228)
 - [Guide in the wiki](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/wiki/English)
 - [Ask a question](https://github.com/Auto-Manag-KVES/Auto-Manag-KVES/discussions)
 - [Contribute or report a problem](CONTRIBUTING.md)
